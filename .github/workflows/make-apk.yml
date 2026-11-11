@@ -9,6 +9,9 @@ on:
 
 jobs:
   Build-Apk:
+    # Only the repository owner triggers builds: visitors opening pull
+    # requests get a skipped run instead of consuming Actions minutes.
+    if: github.actor == github.repository_owner
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repo
