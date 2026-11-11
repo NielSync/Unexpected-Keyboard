@@ -3,8 +3,6 @@
     <string name="short_description">Papan kekunci maya yang ringan dan perihatin-privasi untuk Android.</string>
     <string name="store_description">Aplikasi ini membolehkan anda menaip lebih banyak aksara dengan meleret (swipe) kekunci ke arah penjuru.\n\nAplikasi ini pada asalnya direka untuk pengaturcara (programmer) yang menggunakan Termux.\nKini sesuai untuk kegunaan harian.\n\nAplikasi ini bebas iklan dan merupakan Sumber Terbuka (Open Source).</string>
     <string name="pref_portrait">Dalam mod potret</string>
-    <string name="app_name_release">Papan Kekunci Luar Biasa</string>
-    <string name="app_name_debug">Papan Kekunci Luar Biasa (Debug)</string>
     <string name="pref_portrait_unfolded">Dalam mod potret (terbuka)</string>
     <string name="pref_landscape">Dalam mod landskap</string>
     <string name="pref_landscape_unfolded">Dalam mod landskap terbuka</string>

@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_release">Nenavadna tipkovnica</string>
-    <string name="app_name_debug">Nenavadna tipkovnica (debug)</string>
     <string name="short_description">Lahka in zasebnostno ozaveščena virtualna tipkovnica za Android.</string>
     <string name="store_description">Glavna značilnost je, da lahko vnesete več znakov tako, da tipke povlečete proti vogalom.\n\nTa aplikacija je bila prvotno zasnovana za programerje, ki uporabljajo Termux.\nZdaj je odlična za vsakodnevno uporabo.\n\nTa aplikacija ne vsebuje oglasov in je odprtokodna.</string>
     <string name="pref_portrait">V pokončnem načinu</string>

@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_release">الكيبورد المفاجئ</string>
-    <string name="app_name_debug">الكيبورد المفاجئ (وضع التصحيح)</string>
     <string name="short_description">لوحة مفاتيح افتراضية خفيفة الوزن ومراعية للخصوصية لنظام Android.</string>
     <string name="store_description">الميزة الرئيسية هي إمكانية كتابة المزيد من الأحرف عن طريق تمرير المفاتيح نحو الزوايا.\n\nصُمم هذا التطبيق في الأصل للمبرمجين الذين يستخدمون Termux.\nوهو الآن مثالي للاستخدام اليومي.\n\nلا يحتوي هذا التطبيق على إعلانات وهو مفتوح المصدر.</string>
     <string name="pref_portrait">في الوضع العمودي</string>

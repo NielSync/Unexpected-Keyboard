@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_release">Unexpected Keyboard</string>
-    <string name="app_name_debug">Unexpected Keyboard (Debug)</string>
     <string name="short_description">适用于 Android 的轻量级、注重隐私的虚拟键盘。</string>
     <string name="store_description">你可以通过向角落滑动按键，输出更多字符。\n此应用程序最初是为 Termux 的使用者设计的。\n现在非常适合日常使用。\n\n此应用程序不包含广告，是开源的。</string>
     <string name="pref_portrait">在竖屏模式下</string>
