@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_release">Unexpected Keyboard</string>
     <string name="short_description">Let og privatlivsbevidst virtuelt tastatur til Android.</string>
     <string name="store_description">Hovedfunktionen er at du kan skrive flere karakterer ved at stryge over tasterne mod hjørnerne.\n\nDenne applikation blev originalt designet til programmering med Termux.\nNu er den perfekt til hverdagsbrug.\n\nDenne applikation indeholder ingen reklamer og er Open Source.</string>
     <string name="pref_portrait">I portrættilstand</string>
@@ -169,5 +168,4 @@
     <string name="pref_split_layout_never">Aldrig</string>
     <string name="pref_split_layout_landscape">I landskabstilstand</string>
     <string name="pref_split_layout_wide">På storskærme</string>
-    <string name="app_name_debug">Unexpected Keyboard (Fejfinding)</string>
 </resources>

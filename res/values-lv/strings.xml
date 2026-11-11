@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_release">Neparedzēta tastatūra</string>
-    <string name="app_name_debug">Neparedzēta tastatūra (atkļūdošana)</string>
     <string name="short_description">Mazizmēra un privātumu ievērojoša virtuāla Android tastatūra.</string>
     <string name="store_description">Tastatūras galvenā iespēja — viegli ievadīt jebkuru ASCII rakstzīmi ar pavilkšanu uz taustiņu stūriem.\n\nSākotnēji šī lietotne tika izstrādāta programmētājiem, kas izmanto Termux.\nTagad tā lieliski piemērota arī ikdienas lietošanai.\n\nLietotne nesatur reklāmas, un tās pirmkods ir pieejams visiem.</string>
     <string name="pref_portrait">Vertikālajā orientācijā</string>

@@ -17,7 +17,11 @@ android {
   compileSdkVersion = "android-36"
 
   defaultConfig {
+    // Suffix the application ID to allow installing this fork side by side
+    // with upstream builds. The namespace (and therefore the source package
+    // and the input method class names) stays "juloo.keyboard2".
     applicationId = "juloo.keyboard2"
+    applicationIdSuffix = ".delta"
     minSdk = 21
     targetSdk { version = release(36) }
     versionCode = 57
@@ -74,7 +78,7 @@ android {
         "proguard-rules.pro")
       isShrinkResources = true
       isDebuggable = false
-      resValue("string", "app_name", "@string/app_name_release")
+      resValue("string", "app_name", "Unexpected Keyboard Delta")
       signingConfig = signingConfigs["release"]
     }
 
@@ -83,7 +87,7 @@ android {
       isShrinkResources = false
       isDebuggable = true
       applicationIdSuffix = ".debug"
-      resValue("string", "app_name", "@string/app_name_debug")
+      resValue("string", "app_name", "Unexpected Keyboard Delta (Debug)")
       resValue("bool", "debug_logs", "true")
       signingConfig = signingConfigs["debug"]
     }

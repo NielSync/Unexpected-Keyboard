@@ -10,6 +10,9 @@ on:
 jobs:
   gen-layouts:
     name: Layout list
+    # Only the repository owner triggers checks; visitors opening pull
+    # requests get a skipped run instead of consuming Actions minutes.
+    if: github.actor == github.repository_owner
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repo
@@ -20,6 +23,7 @@ jobs:
 
   check-layouts:
     name: Layout warnings
+    if: github.actor == github.repository_owner
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repo
@@ -30,6 +34,7 @@ jobs:
 
   check-compose:
     name: Compose key data
+    if: github.actor == github.repository_owner
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repo
@@ -40,6 +45,7 @@ jobs:
 
   check-method:
     name: method.xml
+    if: github.actor == github.repository_owner
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repo
@@ -47,3 +53,24 @@ jobs:
     - run: python3 gen_method_xml.py > res/xml/method.xml
     - name: "Run 'gradle test' to update the generated files."
       run: git diff --exit-code
+
+  check-monochrome:
+    name: Monochrome icon
+    if: github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout repo
+      uses: actions/checkout@v4
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.x'
+    - run: pip install shapely
+    - name: Verify the monochrome layer is registered
+      run: |
+        test -f res/drawable/ic_launcher_monochrome.xml
+        grep -q "<monochrome" res/mipmap-anydpi-v26/ic_launcher.xml
+        grep -q "ic_launcher_monochrome" res/mipmap-anydpi-v26/ic_launcher.xml
+    - name: Regenerate the monochrome from the launcher foreground
+      run: python3 gen_monochrome.py
+    - name: "The launcher foreground changed: run 'python3 gen_monochrome.py' and commit the regenerated res/drawable/ic_launcher_monochrome.xml."
+      run: git diff --exit-code -- res/drawable/ic_launcher_monochrome.xml

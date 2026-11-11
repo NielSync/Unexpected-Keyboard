@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_release">අනපේක්ෂිත යතුරු පුවරුව</string>
-    <string name="app_name_debug">අපේක්ෂිත යතුරුපුවරුව (දෝෂ නිවැරදි කිරීම)</string>
     <string name="short_description">සැහැල්ලු සහ පෞද්ගලිකත්වය ගැන සැලකිලිමත් අතථ්‍ය යතුරුපුවරුව.</string>
     <string name="store_description">ප්‍රධාන ලක්ෂණය වන්නේ කොන් දෙසට යතුරු ස්වයිප් කිරීමෙන් ඔබට තවත් අක්ෂර ටයිප් කළ හැකි වීමයි.\n\nමෙම යෙදුම මුලින් නිර්මාණය කර ඇත්තේ Termux භාවිතා කරන ක්‍රමලේඛකයින් සඳහා ය.\n\nදැන් එදිනෙදා භාවිතය සඳහා පරිපූර්ණයි.\n\nමෙම යෙදුමේ දැන්වීම් අඩංගු නොවන අතර විවෘත මූලාශ්‍ර වේ.</string>
     <string name="pref_portrait">ආලේඛ්‍ය ප්‍රකාරයේදි</string>

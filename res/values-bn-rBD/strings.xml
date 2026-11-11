@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_release">অপ্রত্যাশিত কীবোর্ড</string>
-    <string name="app_name_debug">অপ্রত্যাশিত কীবোর্ড (ডিবাগ)</string>
     <string name="short_description">অ্যান্ড্রোয়েডের জন্য হালকা এবং গোপনীয়তা-সচেতন ভার্চুয়াল কীবোর্ড।</string>
     <string name="store_description">এর মূল বৈশিষ্ট্য হলো, কী-গুলো কোণার দিকে সোয়াইপ করে আপনি আরও বেশি অক্ষর টাইপ করতে পারবেন।\n\nএই অ্যাপ্লিকেশনটি মূলত টার্মাক্স (Termux) ব্যবহারকারী প্রোগ্রামারদের জন্য ডিজাইন করা হয়েছিল।\nএখন এটি দৈনন্দিন ব্যবহারের জন্য উপযুক্ত।\n\nএই অ্যাপ্লিকেশনে কোনো বিজ্ঞাপন নেই এবং এটি ওপেন সোর্স।</string>
     <string name="pref_portrait">পোর্ট্রেট বিন্যাসে</string>
